@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: HelpDesk
+
+  ai:
+    ollama.base-url: http://localhost:11434
+    ollama.chat.model: qwen3:latest
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/testdb?allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: root123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
